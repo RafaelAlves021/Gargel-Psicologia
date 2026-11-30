@@ -105,6 +105,18 @@ h1, h2, h3, h4, h5, h6 {
   fill: #FFFFFF;
 }
 
+.brand-logo {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+.footer-logo {
+  height: 82px;
+  width: auto;
+  display: block;
+}
+
 .brand-title {
   font-size: 1.05rem;
   font-weight: 700;
@@ -602,6 +614,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Responsividade adicional */
 @media (max-width: 768px) {
+  .brand-logo { height: 42px; }
   .hero-section { padding-top: 100px; text-align: center; }
   .floating-quote-box { left: 10px; bottom: 10px; }
   .trust-badges { justify-content: center; }
