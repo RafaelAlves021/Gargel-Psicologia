@@ -26,7 +26,7 @@
 /* 2. Reset e Configurações Gerais */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 85px; /* Offset da navbar fixa */
+  scroll-padding-top: 105px; /* Offset da navbar fixa */
 }
 
 body {
@@ -106,13 +106,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .brand-logo {
-  height: 50px;
+  height: 68px;
   width: auto;
   display: block;
 }
 
 .footer-logo {
-  height: 82px;
+  height: 100px;
   width: auto;
   display: block;
 }
@@ -614,7 +614,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Responsividade adicional */
 @media (max-width: 768px) {
-  .brand-logo { height: 42px; }
+  .brand-logo { height: 54px; }
   .hero-section { padding-top: 100px; text-align: center; }
   .floating-quote-box { left: 10px; bottom: 10px; }
   .trust-badges { justify-content: center; }
