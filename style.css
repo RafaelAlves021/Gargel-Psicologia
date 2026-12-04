@@ -37,6 +37,18 @@ body {
   overflow-x: hidden;
 }
 
+/* Marca d'água de fundo (pena da papelaria do Carlos) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("img/fundo-pena.jpg") left center / cover no-repeat;
+  mix-blend-mode: multiply;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sans);
   color: var(--color-primary-brown);
@@ -52,7 +64,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .text-primary-brown { color: var(--color-primary-brown) !important; }
 .text-terracotta { color: var(--color-terracotta) !important; }
-.bg-warm-alt { background-color: var(--color-bg-warm-alt) !important; }
+.bg-warm-alt { background-color: rgba(237, 227, 216, 0.72) !important; }
 
 .max-w-700 { max-width: 700px; }
 .max-w-800 { max-width: 800px; }
@@ -233,7 +245,7 @@ h1, h2, h3, h4, h5, h6 {
 .hero-section {
   padding-top: 130px;
   padding-bottom: 70px;
-  background: radial-gradient(circle at 10% 20%, rgba(237, 227, 216, 0.6) 0%, rgba(247, 242, 236, 1) 90%);
+  background: radial-gradient(circle at 10% 20%, rgba(237, 227, 216, 0.5) 0%, rgba(247, 242, 236, 0) 90%);
 }
 
 .tag-pill {
